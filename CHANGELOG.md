@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 (SM0RGM) 
+
+* Fixade bug som gjorde att long och lat saknades.
+
 ## 2027-01-01 (SM0RGM)
 
 * Uppdaterad mot SK6BA/SSA repeaterdatabas 2026-12-22 04:08:55
